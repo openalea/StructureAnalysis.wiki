@@ -33,7 +33,7 @@ def wrapper(f):
 mod.klass.method = wrapper(mod.klass.method)
 ```
 
-## Howto manage cout stream in C++ functions?
+### Howto manage `std::cout` stream in C++ functions?
 Use a decorator function like:
 
 ```Python
